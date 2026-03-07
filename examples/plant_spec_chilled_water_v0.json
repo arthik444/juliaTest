@@ -1,0 +1,19 @@
+{
+  "version": "chilled_water_v0",
+  "components": {
+    "chillers": [
+      { "id": "ch1", "capacity_kw": 900.0, "cop_nominal": 5.2 },
+      { "id": "ch2", "capacity_kw": 700.0, "cop_nominal": 4.8 }
+    ],
+    "pumps": [
+      { "id": "p1", "max_flow_kg_s": 120.0, "power_kw_at_max": 18.0 }
+    ]
+  },
+  "setpoints": {
+    "supply_temp_c": 7.0
+  },
+  "assumptions": {
+    "water_cp_kj_kg_c": 4.186,
+    "thermal_mass_kj_c": 45000.0
+  }
+}

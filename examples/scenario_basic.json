@@ -1,0 +1,16 @@
+{
+  "duration_s": 3600,
+  "dt_s": 60,
+  "time_series": {
+    "it_load_kw": [
+      { "t": 0, "value": 600.0 },
+      { "t": 1800, "value": 800.0 },
+      { "t": 3000, "value": 700.0 }
+    ],
+    "ambient_c": 31.0
+  },
+  "control": {
+    "pump_speed": 0.85,
+    "chiller_staging": "auto"
+  }
+}
