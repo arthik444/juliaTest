@@ -1,0 +1,18 @@
+# OS/editor
+.DS_Store
+*.swp
+*.swo
+
+# Julia build artifacts
+**/.julia/
+**/deps/
+**/build/
+**/compiled/
+
+# Test/runtime artifacts
+coverage/
+*.lcov
+*.log
+
+# Python venv (if present)
+.venv/
